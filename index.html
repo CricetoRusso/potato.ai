@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>potato.ai</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="chat-container" id="chat">
+ <div class="settings-button" onclick="toggleSettings()">⚙️</div>
+  <div class="settings-menu" id="settingsMenu">
+    <label>Lingua:
+      <select id="languageSelect" onchange="changeLanguage()">
+        <option value="it">Italiano</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+    <label>Tema:
+      <select id="themeSelect" onchange="changeTheme()">
+        <option value="light">Chiaro</option>
+        <option value="dark">Scuro</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="messages" id="messages"></div>
+
+  <div class="input-area">
+    <input type="text" id="userInput" placeholder="Scrivi un messaggio..." />
+    <button onclick="sendMessage()">Invia</button>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
